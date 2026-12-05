@@ -7,7 +7,7 @@ runs:
     - uses: oven-sh/setup-bun@v2
       with:
         # renovate: datasource=github-releases depName=oven-sh/bun
-        bun-version: 1.4.4
+        bun-version: 1.4.5
     - name: Install dependencies
       shell: bash
       run: bun install --frozen-lockfile
